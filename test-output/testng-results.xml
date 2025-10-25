@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-23T21:37:00 IST" name="Suite" finished-at="2025-10-23T21:37:16 IST" duration-ms="15632">
+    <groups>
+    </groups>
+    <test started-at="2025-10-23T21:37:00 IST" name="Test" finished-at="2025-10-23T21:37:16 IST" duration-ms="15632">
+      <class name="com.actitime.testcase.TC1_ActitimeLogin">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.actitime.testcase.TC1_ActitimeLogin@43bc63a3]" started-at="2025-10-23T21:37:00 IST" name="setup" finished-at="2025-10-23T21:37:11 IST" duration-ms="10615" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="login()[pri:0, instance:com.actitime.testcase.TC1_ActitimeLogin@43bc63a3]" started-at="2025-10-23T21:37:11 IST" name="login" finished-at="2025-10-23T21:37:15 IST" duration-ms="4450" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.actitime.testcase.TC1_ActitimeLogin@43bc63a3]" started-at="2025-10-23T21:37:15 IST" name="teardown" finished-at="2025-10-23T21:37:16 IST" duration-ms="479" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.actitime.testcase.TC1_ActitimeLogin -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
